@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>作品 · q119354-ui</title>
+  <meta name="description" content="项目作品与说明：宠物社交站、双人小游戏、这个作品集本身。" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">Q</span>
+        <span>q119354-ui</span>
+      </a>
+      <nav aria-label="主导航">
+        <ul class="nav-links">
+          <li><a href="index.html">首页</a></li>
+          <li><a href="about.html">关于我</a></li>
+          <li><a href="projects.html" aria-current="page">作品</a></li>
+          <li><a href="contact.html">联系</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section>
+      <span class="eyebrow">Projects</span>
+      <h1>做过的作品</h1>
+      <p class="lead">
+        从练习到能真正用起来的东西。每个项目都写了它在做什么、用了什么技术，
+        点标题可以直接看代码。
+      </p>
+    </section>
+
+    <section class="section" aria-label="项目列表">
+      <div class="grid">
+
+        <article class="card project">
+          <div class="title">
+            <a href="https://github.com/q119354-ui/zzs" target="_blank" rel="noreferrer">PawPal 宠物社交站</a>
+            <span class="meta">Next.js · 2026</span>
+          </div>
+          <span class="arrow" aria-hidden="true">↗</span>
+          <p>
+            给猫狗主人做的社区：注册登录、发动态、点赞评论、宠物相亲收藏、遛宠路线，
+            外加两个双人小游戏。数据存在 SQLite 里，JWT 登录，界面按手机优先做的。
+          </p>
+          <div class="tags">
+            <span class="tag">Next.js 16</span>
+            <span class="tag">React 19</span>
+            <span class="tag">Prisma</span>
+            <span class="tag">Tailwind</span>
+          </div>
+        </article>
+
+        <article class="card project">
+          <div class="title">
+            <a href="https://github.com/q119354-ui/zzs/tree/main/src/app/games" target="_blank" rel="noreferrer">小猫挠挠挠 / 狗狗对战</a>
+            <span class="meta">React 状态机 · 2026</span>
+          </div>
+          <span class="arrow" aria-hidden="true">↗</span>
+          <p>
+            同屏双人小游戏：选角色、按键攻击、血条和出招动画都靠状态和计时器驱动，
+            没有用游戏引擎，纯粹是 React 加 CSS 动画。
+          </p>
+          <div class="tags">
+            <span class="tag">React</span>
+            <span class="tag">Hooks</span>
+            <span class="tag">CSS 动画</span>
+          </div>
+        </article>
+
+        <article class="card project">
+          <div class="title">
+            <a href="index.html">个人作品集（你正在看的这个）</a>
+            <span class="meta">HTML · CSS · 2026</span>
+          </div>
+          <span class="arrow" aria-hidden="true">→</span>
+          <p>
+            四个独立页面共用一份样式表，每页都能跳到其他任意一页。没有框架和外部依赖，
+            深色模式、响应式、键盘焦点都是手写的。
+          </p>
+          <div class="tags">
+            <span class="tag">语义化 HTML</span>
+            <span class="tag">Grid / Flex</span>
+            <span class="tag">深色模式</span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="note">
+        想跑起来看效果：在项目目录执行 <code>python3 -m http.server 8080</code>，
+        然后打开 <code>http://127.0.0.1:8080</code>。
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 q119354-ui · 手写 HTML / CSS</span>
+      <span>
+        <a href="https://github.com/q119354-ui" target="_blank" rel="noreferrer">GitHub</a>
+        ·
+        <a href="contact.html">邮箱</a>
+      </span>
+    </div>
+  </footer>
+</body>
+</html>

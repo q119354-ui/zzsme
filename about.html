@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>关于我 · q119354-ui</title>
+  <meta name="description" content="个人介绍与学习经历：从 Python 脚本到前端页面。" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">Q</span>
+        <span>q119354-ui</span>
+      </a>
+      <nav aria-label="主导航">
+        <ul class="nav-links">
+          <li><a href="index.html">首页</a></li>
+          <li><a href="about.html" aria-current="page">关于我</a></li>
+          <li><a href="projects.html">作品</a></li>
+          <li><a href="contact.html">联系</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section>
+      <span class="eyebrow">About</span>
+      <h1>关于我</h1>
+      <p class="lead">
+        我是一个还在学习中的开发者。最开始写 Python 处理数据，后来发现把东西直接放在
+        浏览器里跑起来更有成就感，就开始学 HTML、CSS 和 JavaScript。
+      </p>
+      <p class="lead">
+        我比较在意两件事：一是页面在手机上也得好用，二是代码要让别人一眼看懂。
+        所以这个作品集不用框架，只有四个 HTML 文件加一份共用的样式表。
+      </p>
+    </section>
+
+    <section class="section" aria-labelledby="timeline-title">
+      <h2 id="timeline-title">学习经历</h2>
+      <ol class="timeline">
+        <li>
+          <span class="when">2026 · 现在</span>
+          <h3>课堂作品：四页个人站</h3>
+          <p>用语义化 HTML 和一份共享 CSS 做出四个互相连通的页面，顺手做了深浅色适配。</p>
+        </li>
+        <li>
+          <span class="when">2025</span>
+          <h3>从页面到应用</h3>
+          <p>学 JavaScript 和 React，做出宠物社交站 PawPal：登录、发帖、评论、收藏都接上了真数据库。</p>
+        </li>
+        <li>
+          <span class="when">2024</span>
+          <h3>写下第一行代码</h3>
+          <p>从 Python 起步，写爬虫和小工具，慢慢习惯用脚本解决重复劳动。</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="section" aria-labelledby="skills-title">
+      <h2 id="skills-title">会用的东西</h2>
+      <div class="grid cols-2">
+        <article class="card">
+          <h3>前端</h3>
+          <p>语义化 HTML、现代 CSS 布局（Grid / Flex）、响应式与深色模式。</p>
+          <div class="tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">React</span>
+          </div>
+        </article>
+        <article class="card">
+          <h3>后端与工具</h3>
+          <p>能写一点接口和数据库，习惯用 Git 管版本、用命令行跑项目。</p>
+          <div class="tags">
+            <span class="tag">Next.js</span>
+            <span class="tag">Prisma</span>
+            <span class="tag">Python</span>
+            <span class="tag">Git</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="habits-title">
+      <h2 id="habits-title">平时在做什么</h2>
+      <div class="grid cols-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">📚</div>
+          <h3>看源码</h3>
+          <p>遇到好看的页面会打开开发者工具，看看别人怎么排版。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🐾</div>
+          <h3>做宠物相关的东西</h3>
+          <p>养宠的人需要的好用工具不多，想自己补几个。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🎮</div>
+          <h3>写小游戏</h3>
+          <p>双人同屏的猫咪、狗狗对战，是练习状态管理的好题目。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <a class="btn btn-primary" href="projects.html">继续看作品 →</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 q119354-ui · 手写 HTML / CSS</span>
+      <span>
+        <a href="https://github.com/q119354-ui" target="_blank" rel="noreferrer">GitHub</a>
+        ·
+        <a href="contact.html">邮箱</a>
+      </span>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>联系 · q119354-ui</title>
+  <meta name="description" content="公开邮箱与 GitHub 链接。" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">Q</span>
+        <span>q119354-ui</span>
+      </a>
+      <nav aria-label="主导航">
+        <ul class="nav-links">
+          <li><a href="index.html">首页</a></li>
+          <li><a href="about.html">关于我</a></li>
+          <li><a href="projects.html">作品</a></li>
+          <li><a href="contact.html" aria-current="page">联系</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section>
+      <span class="eyebrow">Contact</span>
+      <h1>聊聊？</h1>
+      <p class="lead">
+        想讨论页面怎么做、发现了 bug，或者只是想说声嗨，都可以直接找我。
+        邮件和 GitHub 都是公开的。
+      </p>
+    </section>
+
+    <section class="section" aria-label="联系方式">
+      <div class="grid">
+
+        <article class="card contact-card">
+          <div class="big-icon" aria-hidden="true">✉️</div>
+          <div class="body">
+            <h3>公开邮箱</h3>
+            <p class="value">q119354-ui@users.noreply.github.com</p>
+            <p class="hint">一般 1～2 天内回复。</p>
+          </div>
+          <button class="copy-btn" type="button" data-copy="q119354-ui@users.noreply.github.com">复制</button>
+        </article>
+
+        <article class="card contact-card">
+          <div class="big-icon" aria-hidden="true">🐙</div>
+          <div class="body">
+            <h3>GitHub</h3>
+            <p class="value">github.com/q119354-ui</p>
+            <p class="hint">代码、提交记录和项目说明都在这里。</p>
+          </div>
+          <a class="copy-btn" href="https://github.com/q119354-ui" target="_blank" rel="noreferrer">打开 ↗</a>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="mail-title">
+      <h2 id="mail-title">直接写信</h2>
+      <p>
+        点下面的按钮会打开你的邮件应用，标题和正文已经填好开头，改完直接发送就行。
+        如果没装邮件应用，复制上面的邮箱地址也一样。
+      </p>
+      <div class="hero-actions">
+        <a
+          class="btn btn-primary"
+          href="mailto:q119354-ui@users.noreply.github.com?subject=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E7%9C%8B%E4%BA%86%E4%BD%A0%E7%9A%84%E4%BD%9C%E5%93%81%E9%9B%86&body=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E5%92%8C%E4%BD%A0%E8%81%8A%E8%81%8A%EF%BC%9A%0A%0A"
+        >写邮件 →</a>
+        <a class="btn btn-ghost" href="projects.html">回头看看作品</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="note">
+        这个页面没有后端，所以没有留言表单；邮箱是真实可用的，复制按钮用的是浏览器剪贴板 API。
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 q119354-ui · 手写 HTML / CSS</span>
+      <span>
+        <a href="https://github.com/q119354-ui" target="_blank" rel="noreferrer">GitHub</a>
+        ·
+        <a href="index.html">回到首页</a>
+      </span>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll("[data-copy]").forEach(function (btn) {
+      btn.addEventListener("click", async function () {
+        var text = btn.getAttribute("data-copy");
+        try {
+          await navigator.clipboard.writeText(text);
+        } catch (err) {
+          var input = document.createElement("textarea");
+          input.value = text;
+          document.body.appendChild(input);
+          input.select();
+          document.execCommand("copy");
+          document.body.removeChild(input);
+        }
+        btn.textContent = "已复制";
+        btn.classList.add("done");
+        setTimeout(function () {
+          btn.textContent = "复制";
+          btn.classList.remove("done");
+        }, 1600);
+      });
+    });
+  </script>
+</body>
+</html>

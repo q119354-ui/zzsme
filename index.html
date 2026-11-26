@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>q119354-ui · 个人作品集</title>
+  <meta name="description" content="q119354-ui 的个人作品集：简介、学习经历、项目作品与联系方式。" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">Q</span>
+        <span>q119354-ui</span>
+      </a>
+      <nav aria-label="主导航">
+        <ul class="nav-links">
+          <li><a href="index.html" aria-current="page">首页</a></li>
+          <li><a href="about.html">关于我</a></li>
+          <li><a href="projects.html">作品</a></li>
+          <li><a href="contact.html">联系</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- 首屏：个人简介摘要 -->
+    <section class="hero">
+      <div>
+        <span class="eyebrow">Portfolio · 课堂作品</span>
+        <h1>你好，我是 <span class="grad">q119354-ui</span><br />一个喜欢把想法做成网页的人</h1>
+        <p class="lead">
+          前端学习者，偏爱干净的排版和顺手的小交互。最近在做宠物相关的网站，
+          也会写点 Python 脚本和双人小游戏。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="projects.html">看看我的作品 →</a>
+          <a class="btn btn-ghost" href="contact.html">联系我</a>
+        </div>
+      </div>
+
+      <aside class="portrait">
+        <div class="avatar" aria-hidden="true">Q</div>
+        <p class="name">q119354-ui</p>
+        <p class="role">前端学习者 · 宠物应用开发者</p>
+        <div class="stats">
+          <div><strong>4</strong><span>独立页面</span></div>
+          <div><strong>3</strong><span>项目作品</span></div>
+          <div><strong>6</strong><span>技术栈</span></div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- 三个入口卡片 -->
+    <section class="section" aria-labelledby="highlights">
+      <h2 id="highlights">从这里开始</h2>
+      <div class="grid cols-3">
+        <a class="card" href="about.html">
+          <div class="icon" aria-hidden="true">🙋</div>
+          <h3>关于我</h3>
+          <p>成长经历、学习路线，以及我是怎么一步步写起网页的。</p>
+        </a>
+        <a class="card" href="projects.html">
+          <div class="icon" aria-hidden="true">🧩</div>
+          <h3>作品</h3>
+          <p>宠物社交站、双人小游戏和这个手写的四页站，都放了说明和链接。</p>
+        </a>
+        <a class="card" href="contact.html">
+          <div class="icon" aria-hidden="true">✉️</div>
+          <h3>联系</h3>
+          <p>公开邮箱和 GitHub 主页，欢迎交流、提意见或者一起玩。</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="note">
+        这是四个独立的 HTML 文件（<code>index / about / projects / contact</code>），
+        不是同一个页面里的四个区块；每页顶部都能跳到其他任意一页。
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 q119354-ui · 手写 HTML / CSS</span>
+      <span>
+        <a href="https://github.com/q119354-ui" target="_blank" rel="noreferrer">GitHub</a>
+        ·
+        <a href="contact.html">邮箱</a>
+      </span>
+    </div>
+  </footer>
+</body>
+</html>
