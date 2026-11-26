@@ -48,6 +48,17 @@ python3 -m http.server 8080
 | 学习经历 | `about.html` 里的 `.timeline` |
 | 项目 | `projects.html` 里的三个 `.card.project` |
 
+## 和宠物站（PawPal）的关联
+
+作品集首页和作品页都放了 PawPal 的直达入口，点「打开宠物站」直接新标签打开 <http://127.0.0.1:3000>。
+页面底部脚本会用一次 `no-cors` 请求探测本机 3000 端口，用徽章显示「本地运行中 / 本地未启动」。
+
+宠物站要单独跑起来：
+
+```bash
+cd ../pawpal && npm run serve:local   # 后台常驻，3000 端口
+```
+
 ## 对照作业要求
 
 - ✅ 四个独立 `.html` 文件，不是一个页面的四个区块

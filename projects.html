@@ -55,6 +55,12 @@
             <span class="tag">Prisma</span>
             <span class="tag">Tailwind</span>
           </div>
+          <div class="project-actions">
+            <a class="btn btn-primary btn-sm" href="http://127.0.0.1:3000/" target="_blank" rel="noreferrer">打开网站 ↗</a>
+            <a class="btn btn-ghost btn-sm" href="https://github.com/q119354-ui/zzs" target="_blank" rel="noreferrer">看源码</a>
+            <span class="badge" data-pawpal-badge title="检测本机 3000 端口">检测中…</span>
+          </div>
+          <p class="hint-line">本地运行时打开：<code>http://127.0.0.1:3000</code>；没启动就 <code>cd pawpal &amp;&amp; npm run serve:local</code>。</p>
         </article>
 
         <article class="card project">
@@ -112,5 +118,23 @@
       </span>
     </div>
   </footer>
+  <script>
+    (async function () {
+      var badges = document.querySelectorAll("[data-pawpal-badge]");
+      if (!badges.length) return;
+      var ok = false;
+      try {
+        var ctrl = new AbortController();
+        var timer = setTimeout(function () { ctrl.abort(); }, 1600);
+        await fetch("http://127.0.0.1:3000/api", { mode: "no-cors", cache: "no-store", signal: ctrl.signal });
+        clearTimeout(timer);
+        ok = true;
+      } catch (err) { ok = false; }
+      badges.forEach(function (b) {
+        b.textContent = ok ? "本地运行中" : "本地未启动";
+        b.classList.add(ok ? "ok" : "off");
+      });
+    })();
+  </script>
 </body>
 </html>
