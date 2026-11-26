@@ -27,6 +27,17 @@ python3 -m http.server 8080
 
 停止：`./stop.sh`
 
+## 部署到 GitHub Pages
+
+仓库：<https://github.com/q119354-ui/zzsme>
+
+1. 仓库 → `Settings` → `Pages`
+2. `Source` 选 `Deploy from a branch`
+3. `Branch` 选 `main`，目录选 `/ (root)` → `Save`
+4. 等 1 分钟，打开 <https://q119354-ui.github.io/zzsme/>
+
+之后更新代码：`GH_TOKEN=<token> bash publish.sh q119354-ui/zzsme`
+
 ## 换成自己的信息
 
 | 要改的地方 | 位置 |
